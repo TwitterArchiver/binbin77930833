@@ -1,0 +1,306 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1775522951749591040",
+    "conversation_id": "2111745457080987850",
+    "created_at": "2026-10-18T09:09:46.000Z",
+    "display_text_range": [
+      12,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T10:09:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111746550909317492"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1720722874829570048",
+          "start": 0,
+          "username": "07linseven"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111746550909317492",
+    "in_reply_to_user_id": "1720722874829570048",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111745457080987850",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@07linseven 妈妈抱抱"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 18800,
+        "height": 1280,
+        "media_key": "13_2111745426001141760",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2111745426001141760/img/PovflvzcUDcIYFOR.jpg",
+        "public_metrics": {
+          "view_count": 1
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111745426001141760/vid/avc1/320x568/5x1lya9GJ6g287Df.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111745426001141760/vid/avc1/480x852/pX4FKSrHgQcdVYkx.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111745426001141760/vid/avc1/720x1280/CEReS1lPhYS_nFZr.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2111745426001141760/pl/cOIWWnUDvAl9X_q5.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1775522951749591040",
+        "conversation_id": "2111745457080987850",
+        "created_at": "2026-10-18T09:09:46.000Z",
+        "display_text_range": [
+          12,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T10:09:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111746550909317492"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1720722874829570048",
+              "start": 0,
+              "username": "07linseven"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111746550909317492",
+        "in_reply_to_user_id": "1720722874829570048",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111745457080987850",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@07linseven 妈妈抱抱"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2111745426001141760"
+          ]
+        },
+        "author_id": "1720722874829570048",
+        "conversation_id": "2111745457080987850",
+        "created_at": "2026-10-18T09:05:25.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T10:05:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111745457080987850"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 17,
+              "start": 14,
+              "tag": "男娘"
+            },
+            {
+              "end": 25,
+              "start": 18,
+              "tag": "femboy"
+            },
+            {
+              "end": 32,
+              "start": 26,
+              "tag": "sissy"
+            },
+            {
+              "end": 36,
+              "start": 33,
+              "tag": "雌堕"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Y41qLEJtTF",
+              "end": 60,
+              "expanded_url": "https://x.com/07linseven/status/2111745457080987850/video/1",
+              "media_key": "13_2111745426001141760",
+              "start": 37,
+              "url": "https://t.co/Y41qLEJtTF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111745457080987850",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2111745426001141760"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 8,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "喷出来了好爽哦齁齁齁齁去了\n#男娘 #femboy #sissy #雌堕 https://t.co/Y41qLEJtTF"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-03T13:57:29.000Z",
+        "description": "07年丨无证含糖丨mtf丨提供免费药物咨询丨药理低能选手丨互fo😭😭😭丨愿每一个药物滥用者脱离深渊丨一切曾经的错误最后都要买单，最后谁都逃不掉 匿名提问https://t.co/72Eg4eXf8L",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/binbin779",
+                "end": 99,
+                "expanded_url": "https://ngl.link/binbin779",
+                "start": 76,
+                "url": "https://t.co/72Eg4eXf8L"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yaowubaike.ca",
+                "end": 23,
+                "expanded_url": "http://yaowubaike.ca",
+                "start": 0,
+                "url": "https://t.co/JSuLk93yzh"
+              }
+            ]
+          }
+        },
+        "id": "1775522951749591040",
+        "is_identity_verified": false,
+        "location": "普瑞巴林工厂🏭",
+        "most_recent_tweet_id": "2111746550909317492",
+        "name": "Rosemary🍥🏳️‍⚧️️‍",
+        "pinned_tweet_id": "2070154449046437916",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1775522951749591040/1789575342",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2009670845724274690/Dujk7KSM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 582,
+          "following_count": 408,
+          "like_count": 2909,
+          "listed_count": 2,
+          "media_count": 101,
+          "tweet_count": 846
+        },
+        "url": "https://t.co/JSuLk93yzh",
+        "username": "binbin77930833",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-11-04T08:41:30.000Z",
+        "description": "∣已梦游国家50+ | ｜男女混血 | 渝籍猪猪  | \n| 985没考 | 资深掌握汉语｜猪｜\n无门槛但是只欢迎有礼貌的好宝宝❤️要是真的很喜欢我想打赏就打赏一张小月卡就好了多的钱自己拿去买点好吃的❤️",
+        "id": "1720722874829570048",
+        "is_identity_verified": false,
+        "location": "重庆",
+        "most_recent_tweet_id": "2111745457080987850",
+        "name": "臨柒",
+        "pinned_tweet_id": "2104013752828084292",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720722874829570048/1775104531",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100036549215989760/AGtHS0fC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1716,
+          "following_count": 31,
+          "like_count": 230,
+          "listed_count": 9,
+          "media_count": 66,
+          "tweet_count": 222
+        },
+        "url": "",
+        "username": "07linseven",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

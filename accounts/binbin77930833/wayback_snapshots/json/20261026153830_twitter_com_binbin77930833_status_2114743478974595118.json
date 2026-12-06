@@ -1,0 +1,259 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1775522951749591040",
+    "conversation_id": "2114743478974595118",
+    "created_at": "2026-10-26T15:38:30.000Z",
+    "display_text_range": [
+      0,
+      9
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T16:38:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2114743478974595118"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/zhaoshiyu10110…",
+          "end": 33,
+          "expanded_url": "https://twitter.com/zhaoshiyu101107/status/2114733294323708019",
+          "start": 10,
+          "url": "https://t.co/DQmal82nED"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114743478974595118",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114733294323708019",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我真回复不了我炸了 https://t.co/DQmal82nED"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1775522951749591040",
+        "conversation_id": "2114743478974595118",
+        "created_at": "2026-10-26T15:38:30.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T16:38:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114743478974595118"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/zhaoshiyu10110…",
+              "end": 33,
+              "expanded_url": "https://twitter.com/zhaoshiyu101107/status/2114733294323708019",
+              "start": 10,
+              "url": "https://t.co/DQmal82nED"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114743478974595118",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114733294323708019",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我真回复不了我炸了 https://t.co/DQmal82nED"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1930561344304193537",
+        "conversation_id": "2114530726725259459",
+        "created_at": "2026-10-26T14:58:01.000Z",
+        "display_text_range": [
+          16,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T15:58:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114733294323708019"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1775522951749591040",
+              "start": 0,
+              "username": "binbin77930833"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114733294323708019",
+        "in_reply_to_user_id": "1775522951749591040",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114530726725259459",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@binbin77930833 （人话:这几天不上了）"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-03T13:57:29.000Z",
+        "description": "07年丨无证含糖丨mtf丨提供免费药物咨询丨药理低能选手丨互fo😭😭😭丨愿每一个药物滥用者脱离深渊丨一切曾经的错误最后都要买单，最后谁都逃不掉 匿名提问https://t.co/72Eg4eXf8L",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/binbin779",
+                "end": 99,
+                "expanded_url": "https://ngl.link/binbin779",
+                "start": 76,
+                "url": "https://t.co/72Eg4eXf8L"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yaowubaike.ca",
+                "end": 23,
+                "expanded_url": "http://yaowubaike.ca",
+                "start": 0,
+                "url": "https://t.co/JSuLk93yzh"
+              }
+            ]
+          }
+        },
+        "id": "1775522951749591040",
+        "is_identity_verified": false,
+        "location": "普瑞巴林工厂🏭",
+        "most_recent_tweet_id": "2114743478974595118",
+        "name": "Rosemary🍥🏳️‍⚧️️‍",
+        "pinned_tweet_id": "2070154449046437916",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1775522951749591040/1789575342",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2009670845724274690/Dujk7KSM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 590,
+          "following_count": 414,
+          "like_count": 3088,
+          "listed_count": 2,
+          "media_count": 103,
+          "tweet_count": 871
+        },
+        "url": "https://t.co/JSuLk93yzh",
+        "username": "binbin77930833",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-05T09:44:46.000Z",
+        "description": "10年高一在读 | 🎂11.7 | 🏳‍⚧️MtF | 🍥HRT 177/55kg？ | 📍山东青岛 ｜ 淡推喵 ｜ qq:195525197",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "zhaoishiyu.top",
+                "end": 23,
+                "expanded_url": "https://www.zhaoishiyu.top",
+                "start": 0,
+                "url": "https://t.co/hWWybqCnhC"
+              }
+            ]
+          }
+        },
+        "id": "1930561344304193537",
+        "is_identity_verified": false,
+        "location": "Japan",
+        "most_recent_tweet_id": "2114733294323708019",
+        "name": "昭诗雨",
+        "pinned_tweet_id": "2113736686668853663",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1930561344304193537/1749116910",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1930562166538817536/QWEZpzaI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 106,
+          "following_count": 301,
+          "like_count": 46,
+          "listed_count": 1,
+          "media_count": 8,
+          "tweet_count": 83
+        },
+        "url": "https://t.co/hWWybqCnhC",
+        "username": "zhaoshiyu101107",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

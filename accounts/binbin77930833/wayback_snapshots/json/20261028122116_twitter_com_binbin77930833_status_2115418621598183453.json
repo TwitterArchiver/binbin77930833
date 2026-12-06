@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1775522951749591040",
+    "conversation_id": "2115418621598183453",
+    "created_at": "2026-10-28T12:21:16.000Z",
+    "display_text_range": [
+      0,
+      56
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T13:21:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115418621598183453"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/n552aa8/status…",
+          "end": 80,
+          "expanded_url": "https://twitter.com/n552aa8/status/2108828050817204588",
+          "start": 57,
+          "url": "https://t.co/yULVsJUUxf"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115418621598183453",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108828050817204588",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "小时候一直觉得抽烟、喝酒，自残，同性恋、抑郁症、心理有问题、穿孔，逃学这些听起来都好恐怖，现在发现这些都是我朋友 https://t.co/yULVsJUUxf"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1775522951749591040",
+        "conversation_id": "2115418621598183453",
+        "created_at": "2026-10-28T12:21:16.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T13:21:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115418621598183453"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/n552aa8/status…",
+              "end": 80,
+              "expanded_url": "https://twitter.com/n552aa8/status/2108828050817204588",
+              "start": 57,
+              "url": "https://t.co/yULVsJUUxf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115418621598183453",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108828050817204588",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "小时候一直觉得抽烟、喝酒，自残，同性恋、抑郁症、心理有问题、穿孔，逃学这些听起来都好恐怖，现在发现这些都是我朋友 https://t.co/yULVsJUUxf"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2047433069116719104",
+        "conversation_id": "2108828050817204588",
+        "created_at": "2026-10-10T07:52:42.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T08:52:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108828050817204588"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/asaltfishes/st…",
+              "end": 80,
+              "expanded_url": "https://twitter.com/asaltfishes/status/2108574363834589447",
+              "start": 57,
+              "url": "https://t.co/HptINjgyGO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108828050817204588",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 2176,
+          "like_count": 39,
+          "quote_count": 6,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108574363834589447",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "小时候一直觉得抽烟、喝酒，自残，同性恋、抑郁症、心理有问题、穿孔，逃学这些听起来都好恐怖，现在发现这些都是我朋友 https://t.co/HptINjgyGO"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-03T13:57:29.000Z",
+        "description": "07年丨无证含糖丨mtf丨提供免费药物咨询丨药理低能选手丨互fo😭😭😭丨愿每一个药物滥用者脱离深渊丨一切曾经的错误最后都要买单，最后谁都逃不掉 匿名提问https://t.co/72Eg4eXf8L",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/binbin779",
+                "end": 99,
+                "expanded_url": "https://ngl.link/binbin779",
+                "start": 76,
+                "url": "https://t.co/72Eg4eXf8L"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yaowubaike.ca",
+                "end": 23,
+                "expanded_url": "http://yaowubaike.ca",
+                "start": 0,
+                "url": "https://t.co/JSuLk93yzh"
+              }
+            ]
+          }
+        },
+        "id": "1775522951749591040",
+        "is_identity_verified": false,
+        "location": "普瑞巴林工厂🏭",
+        "most_recent_tweet_id": "2115418621598183453",
+        "name": "Rosemary🍥🏳️‍⚧️️‍",
+        "pinned_tweet_id": "2070154449046437916",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1775522951749591040/1789575342",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2009670845724274690/Dujk7KSM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 589,
+          "following_count": 413,
+          "like_count": 3130,
+          "listed_count": 2,
+          "media_count": 103,
+          "tweet_count": 876
+        },
+        "url": "https://t.co/JSuLk93yzh",
+        "username": "binbin77930833",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-23T21:51:07.000Z",
+        "description": "08/mtx（f？/ENTP-T/ASD/C-PTSD/ADHD/双相混合性发作/BPD/osdd-1a/重度焦虑/重度失眠/家长不稳定党/hrt：2024-8-25/ 小证：2025-11-14/坐标上海/oder💊/长在春风中，活在药效里。/上海市贴贴微信群群主/ 🚪25（同类免费，过门私信）",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "n552aa.github.io",
+                "end": 23,
+                "expanded_url": "http://n552aa.github.io",
+                "start": 0,
+                "url": "https://t.co/ugd1wwbKjr"
+              }
+            ]
+          }
+        },
+        "id": "2047433069116719104",
+        "is_identity_verified": false,
+        "location": "宛平南路600号",
+        "most_recent_tweet_id": "2114202062904815920",
+        "name": "N552AA🍥🍜🍣🍕💊🍫（八代目）",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2047433261555576832/tJJpmxLi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1063,
+          "following_count": 182,
+          "like_count": 519,
+          "listed_count": 4,
+          "media_count": 34,
+          "tweet_count": 289
+        },
+        "url": "https://t.co/ugd1wwbKjr",
+        "username": "N552AA8",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

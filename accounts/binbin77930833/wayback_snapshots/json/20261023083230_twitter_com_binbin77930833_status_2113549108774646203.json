@@ -1,0 +1,230 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1775522951749591040",
+    "conversation_id": "2113520097767940185",
+    "created_at": "2026-10-23T08:32:30.000Z",
+    "display_text_range": [
+      12,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T09:32:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113549108774646203"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1720722874829570048",
+          "start": 0,
+          "username": "07linseven"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113549108774646203",
+    "in_reply_to_user_id": "1720722874829570048",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113520097767940185",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@07linseven 抱抱你"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1775522951749591040",
+        "conversation_id": "2113520097767940185",
+        "created_at": "2026-10-23T08:32:30.000Z",
+        "display_text_range": [
+          12,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T09:32:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113549108774646203"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1720722874829570048",
+              "start": 0,
+              "username": "07linseven"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113549108774646203",
+        "in_reply_to_user_id": "1720722874829570048",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113520097767940185",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@07linseven 抱抱你"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720722874829570048",
+        "conversation_id": "2113520097767940185",
+        "created_at": "2026-10-23T06:37:13.000Z",
+        "display_text_range": [
+          0,
+          138
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T07:37:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113520097767940185"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2113520097767940185",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 164,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "感觉那种西格玛视频真的害了国内好多年轻的小男生，我给我同学出谋划策让他请心仪的女生吃饭居然被旁边一个神人说“男人从不要给女人爆金币”，我的天人家gal男主也要送礼物加好感度啊，还有真的不要只是单纯去吃饭这是你展示自己的机会还能摸清楚对方的口味喜欢的菜品也能为下一次出门留下铺垫"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-03T13:57:29.000Z",
+        "description": "07年丨无证含糖丨mtf丨提供免费药物咨询丨药理低能选手丨互fo😭😭😭丨愿每一个药物滥用者脱离深渊丨一切曾经的错误最后都要买单，最后谁都逃不掉 匿名提问https://t.co/72Eg4eXf8L",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/binbin779",
+                "end": 99,
+                "expanded_url": "https://ngl.link/binbin779",
+                "start": 76,
+                "url": "https://t.co/72Eg4eXf8L"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yaowubaike.ca",
+                "end": 23,
+                "expanded_url": "http://yaowubaike.ca",
+                "start": 0,
+                "url": "https://t.co/JSuLk93yzh"
+              }
+            ]
+          }
+        },
+        "id": "1775522951749591040",
+        "is_identity_verified": false,
+        "location": "普瑞巴林工厂🏭",
+        "most_recent_tweet_id": "2113549108774646203",
+        "name": "Rosemary🍥🏳️‍⚧️️‍",
+        "pinned_tweet_id": "2070154449046437916",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1775522951749591040/1789575342",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2009670845724274690/Dujk7KSM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 587,
+          "following_count": 415,
+          "like_count": 3012,
+          "listed_count": 2,
+          "media_count": 103,
+          "tweet_count": 862
+        },
+        "url": "https://t.co/JSuLk93yzh",
+        "username": "binbin77930833",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-11-04T08:41:30.000Z",
+        "description": "∣已梦游国家50+ | ｜男女混血 | 渝籍猪猪  | \n| 985没考 | 资深掌握汉语｜猪｜\n无门槛但是只欢迎有礼貌的好宝宝❤️要是真的很喜欢我想打赏就打赏一张小月卡就好了多的钱自己拿去买点好吃的❤️",
+        "id": "1720722874829570048",
+        "is_identity_verified": false,
+        "location": "重庆奶龙大学",
+        "most_recent_tweet_id": "2113527266013843813",
+        "name": "臨柒",
+        "pinned_tweet_id": "2104013752828084292",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720722874829570048/1775104531",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100036549215989760/AGtHS0fC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2064,
+          "following_count": 35,
+          "like_count": 274,
+          "listed_count": 9,
+          "media_count": 72,
+          "tweet_count": 209
+        },
+        "url": "",
+        "username": "07linseven",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

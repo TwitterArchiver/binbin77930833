@@ -1,0 +1,450 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2110523134981832704"
+      ],
+      "media_source_tweet_id": [
+        "2110523152715399667"
+      ]
+    },
+    "author_id": "1775522951749591040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "839543165002506240",
+          "name": "Anime"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "839543165002506240",
+          "name": "Anime"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1297951101136732160",
+          "name": "Animation & comics"
+        }
+      }
+    ],
+    "conversation_id": "2110899320790905167",
+    "created_at": "2026-10-16T01:03:11.000Z",
+    "display_text_range": [
+      0,
+      110
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T02:03:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110899320790905167"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1617931550779113476",
+          "start": 3,
+          "username": "Oscuridarkness"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/SVWJczBo9z",
+          "end": 110,
+          "expanded_url": "https://x.com/Oscuridarkness/status/2110523152715399667/photo/1",
+          "media_key": "16_2110523134981832704",
+          "start": 87,
+          "url": "https://t.co/SVWJczBo9z"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110899320790905167",
+    "lang": "es",
+    "media_metadata": [
+      {
+        "media_key": "16_2110523134981832704"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3135
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110523152715399667",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Oscuridarkness: Si esta es la manera de ir al mundo del anime, lo haré sin dudarlo https://t.co/SVWJczBo9z"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 178,
+        "media_key": "16_2110523134981832704",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HUoVm_bWAAAKcrj.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HUoVm_bWAAAKcrj.mp4"
+          }
+        ],
+        "width": 320
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2110523134981832704"
+          ],
+          "media_source_tweet_id": [
+            "2110523152715399667"
+          ]
+        },
+        "author_id": "1775522951749591040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "839543165002506240",
+              "name": "Anime"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839543165002506240",
+              "name": "Anime"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1297951101136732160",
+              "name": "Animation & comics"
+            }
+          }
+        ],
+        "conversation_id": "2110899320790905167",
+        "created_at": "2026-10-16T01:03:11.000Z",
+        "display_text_range": [
+          0,
+          110
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T02:03:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110899320790905167"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1617931550779113476",
+              "start": 3,
+              "username": "Oscuridarkness"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/SVWJczBo9z",
+              "end": 110,
+              "expanded_url": "https://x.com/Oscuridarkness/status/2110523152715399667/photo/1",
+              "media_key": "16_2110523134981832704",
+              "start": 87,
+              "url": "https://t.co/SVWJczBo9z"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110899320790905167",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "16_2110523134981832704"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3135
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110523152715399667",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Oscuridarkness: Si esta es la manera de ir al mundo del anime, lo haré sin dudarlo https://t.co/SVWJczBo9z"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2110523134981832704"
+          ]
+        },
+        "author_id": "1617931550779113476",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "839543165002506240",
+              "name": "Anime"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839543165002506240",
+              "name": "Anime"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1297951101136732160",
+              "name": "Animation & comics"
+            }
+          }
+        ],
+        "conversation_id": "2110523152715399667",
+        "created_at": "2026-10-15T00:08:25.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T01:08:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110523152715399667"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/SVWJczBo9z",
+              "end": 90,
+              "expanded_url": "https://x.com/Oscuridarkness/status/2110523152715399667/photo/1",
+              "media_key": "16_2110523134981832704",
+              "start": 67,
+              "url": "https://t.co/SVWJczBo9z"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110523152715399667",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "16_2110523134981832704"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1658,
+          "impression_count": 254781,
+          "like_count": 16276,
+          "quote_count": 97,
+          "reply_count": 60,
+          "retweet_count": 3135
+        },
+        "reply_settings": "everyone",
+        "text": "Si esta es la manera de ir al mundo del anime, lo haré sin dudarlo https://t.co/SVWJczBo9z"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-03T13:57:29.000Z",
+        "description": "07年丨无证含糖丨mtf丨提供免费药物咨询丨药理低能选手丨互fo😭😭😭丨愿每一个药物滥用者脱离深渊丨一切曾经的错误最后都要买单，最后谁都逃不掉 匿名提问https://t.co/72Eg4eXf8L",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/binbin779",
+                "end": 99,
+                "expanded_url": "https://ngl.link/binbin779",
+                "start": 76,
+                "url": "https://t.co/72Eg4eXf8L"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yaowubaike.ca",
+                "end": 23,
+                "expanded_url": "http://yaowubaike.ca",
+                "start": 0,
+                "url": "https://t.co/JSuLk93yzh"
+              }
+            ]
+          }
+        },
+        "id": "1775522951749591040",
+        "is_identity_verified": false,
+        "location": "普瑞巴林工厂🏭",
+        "most_recent_tweet_id": "2110899320790905167",
+        "name": "Rosemary🍥🏳️‍⚧️️‍",
+        "pinned_tweet_id": "2070154449046437916",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1775522951749591040/1789575342",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2009670845724274690/Dujk7KSM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 585,
+          "following_count": 411,
+          "like_count": 2847,
+          "listed_count": 2,
+          "media_count": 101,
+          "tweet_count": 835
+        },
+        "url": "https://t.co/JSuLk93yzh",
+        "username": "binbin77930833",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-01-24T17:05:25.000Z",
+        "description": "soy un otaku raro, deprimente e introvertido, 16 años, suelo escuchar música ambiental, japonesa y olds de los 40s-90s rock mayormente, mi discord otakuinfame",
+        "id": "1617931550779113476",
+        "is_identity_verified": false,
+        "location": "Venezuela",
+        "most_recent_tweet_id": "2110898654168903847",
+        "name": "Regino-kun",
+        "pinned_tweet_id": "2104345473691877378",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1617931550779113476/1792004288",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108204272269529088/RoEMMH9e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 851,
+          "following_count": 2351,
+          "like_count": 6667,
+          "listed_count": 2,
+          "media_count": 275,
+          "tweet_count": 3121
+        },
+        "url": "",
+        "username": "Oscuridarkness",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

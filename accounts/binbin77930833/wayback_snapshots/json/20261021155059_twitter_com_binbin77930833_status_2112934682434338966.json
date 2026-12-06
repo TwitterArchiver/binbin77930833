@@ -1,0 +1,267 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1775522951749591040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10045225402",
+          "name": "X"
+        }
+      }
+    ],
+    "conversation_id": "2112934682434338966",
+    "created_at": "2026-10-21T15:50:59.000Z",
+    "display_text_range": [
+      0,
+      101
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T16:50:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112934682434338966"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2779038975",
+          "start": 3,
+          "username": "Emji_kazer"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112934682434338966",
+    "lang": "fr",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2563
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112195309090529372",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Emji_kazer: Les chinois sur Twitter ils ont l’air de gens sympas qui aiment beaucoup trop le sexe"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1775522951749591040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10045225402",
+              "name": "X"
+            }
+          }
+        ],
+        "conversation_id": "2112934682434338966",
+        "created_at": "2026-10-21T15:50:59.000Z",
+        "display_text_range": [
+          0,
+          101
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T16:50:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112934682434338966"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2779038975",
+              "start": 3,
+              "username": "Emji_kazer"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112934682434338966",
+        "lang": "fr",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2563
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112195309090529372",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Emji_kazer: Les chinois sur Twitter ils ont l’air de gens sympas qui aiment beaucoup trop le sexe"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2779038975",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10045225402",
+              "name": "X"
+            }
+          }
+        ],
+        "conversation_id": "2112195309090529372",
+        "created_at": "2026-10-19T14:52:59.000Z",
+        "display_text_range": [
+          0,
+          85
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T15:52:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112195309090529372"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112195309090529372",
+        "lang": "fr",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2555,
+          "impression_count": 3148030,
+          "like_count": 57438,
+          "quote_count": 488,
+          "reply_count": 2900,
+          "retweet_count": 2563
+        },
+        "reply_settings": "everyone",
+        "text": "Les chinois sur Twitter ils ont l’air de gens sympas qui aiment beaucoup trop le sexe"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-03T13:57:29.000Z",
+        "description": "07年丨无证含糖丨mtf丨提供免费药物咨询丨药理低能选手丨互fo😭😭😭丨愿每一个药物滥用者脱离深渊丨一切曾经的错误最后都要买单，最后谁都逃不掉 匿名提问https://t.co/72Eg4eXf8L",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/binbin779",
+                "end": 99,
+                "expanded_url": "https://ngl.link/binbin779",
+                "start": 76,
+                "url": "https://t.co/72Eg4eXf8L"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yaowubaike.ca",
+                "end": 23,
+                "expanded_url": "http://yaowubaike.ca",
+                "start": 0,
+                "url": "https://t.co/JSuLk93yzh"
+              }
+            ]
+          }
+        },
+        "id": "1775522951749591040",
+        "is_identity_verified": false,
+        "location": "普瑞巴林工厂🏭",
+        "most_recent_tweet_id": "2112934682434338966",
+        "name": "Rosemary🍥🏳️‍⚧️️‍",
+        "pinned_tweet_id": "2070154449046437916",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1775522951749591040/1789575342",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2009670845724274690/Dujk7KSM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 585,
+          "following_count": 411,
+          "like_count": 2977,
+          "listed_count": 2,
+          "media_count": 103,
+          "tweet_count": 855
+        },
+        "url": "https://t.co/JSuLk93yzh",
+        "username": "binbin77930833",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-09-21T15:04:35.000Z",
+        "description": "WARNING : METEOR INCOMING",
+        "id": "2779038975",
+        "is_identity_verified": false,
+        "location": "METEOR INCOMING",
+        "most_recent_tweet_id": "2112924807926870463",
+        "name": "METEOR INCOMING | EMJI",
+        "pinned_tweet_id": "1906327539917734172",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2779038975/1791675408",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106839799445221377/A1JRJyxY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 973,
+          "following_count": 586,
+          "like_count": 77120,
+          "listed_count": 4,
+          "media_count": 5402,
+          "tweet_count": 155029
+        },
+        "url": "",
+        "username": "Emji_kazer",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

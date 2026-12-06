@@ -1,0 +1,332 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1775522951749591040",
+    "conversation_id": "2113132745203536070",
+    "created_at": "2026-10-22T07:43:05.000Z",
+    "display_text_range": [
+      12,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T08:43:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113174286605422958"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1720722874829570048",
+          "start": 0,
+          "username": "07linseven"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113174286605422958",
+    "in_reply_to_user_id": "1720722874829570048",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113132745203536070",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@07linseven 姐姐"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 521,
+        "media_key": "3_2113132720604037120",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVNbA3bbwAAccrg.jpg",
+        "width": 695
+      },
+      {
+        "height": 735,
+        "media_key": "3_2113132726576701440",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVNbBNrbYAA8tPd.jpg",
+        "width": 881
+      },
+      {
+        "height": 1207,
+        "media_key": "3_2113132732557701120",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVNbBj9aMAAI0Ut.jpg",
+        "width": 1440
+      },
+      {
+        "height": 949,
+        "media_key": "3_2113132739222478849",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVNbB8yaoAEQB5_.jpg",
+        "width": 747
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1775522951749591040",
+        "conversation_id": "2113132745203536070",
+        "created_at": "2026-10-22T07:43:05.000Z",
+        "display_text_range": [
+          12,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T08:43:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113174286605422958"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1720722874829570048",
+              "start": 0,
+              "username": "07linseven"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113174286605422958",
+        "in_reply_to_user_id": "1720722874829570048",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113132745203536070",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@07linseven 姐姐"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113132720604037120",
+            "3_2113132726576701440",
+            "3_2113132732557701120",
+            "3_2113132739222478849"
+          ]
+        },
+        "author_id": "1720722874829570048",
+        "conversation_id": "2113132745203536070",
+        "created_at": "2026-10-22T04:58:01.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T05:58:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113132745203536070"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 46,
+              "start": 43,
+              "tag": "男娘"
+            },
+            {
+              "end": 51,
+              "start": 47,
+              "tag": "土下座"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/fDIiD4gxVs",
+              "end": 75,
+              "expanded_url": "https://x.com/07linseven/status/2113132745203536070/photo/1",
+              "media_key": "3_2113132720604037120",
+              "start": 52,
+              "url": "https://t.co/fDIiD4gxVs"
+            },
+            {
+              "display_url": "pic.x.com/fDIiD4gxVs",
+              "end": 75,
+              "expanded_url": "https://x.com/07linseven/status/2113132745203536070/photo/1",
+              "media_key": "3_2113132726576701440",
+              "start": 52,
+              "url": "https://t.co/fDIiD4gxVs"
+            },
+            {
+              "display_url": "pic.x.com/fDIiD4gxVs",
+              "end": 75,
+              "expanded_url": "https://x.com/07linseven/status/2113132745203536070/photo/1",
+              "media_key": "3_2113132732557701120",
+              "start": 52,
+              "url": "https://t.co/fDIiD4gxVs"
+            },
+            {
+              "display_url": "pic.x.com/fDIiD4gxVs",
+              "end": 75,
+              "expanded_url": "https://x.com/07linseven/status/2113132745203536070/photo/1",
+              "media_key": "3_2113132739222478849",
+              "start": 52,
+              "url": "https://t.co/fDIiD4gxVs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113132745203536070",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113132720604037120"
+          },
+          {
+            "media_key": "3_2113132726576701440"
+          },
+          {
+            "media_key": "3_2113132732557701120"
+          },
+          {
+            "media_key": "3_2113132739222478849"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 158,
+          "like_count": 11,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "土下座🖤爱死这个姿势了🖤\n咦不会吧光跪下磕头就会高潮了吗？真是个无可救药的变态杂鱼呢\n#男娘 #土下座 https://t.co/fDIiD4gxVs"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-03T13:57:29.000Z",
+        "description": "07年丨无证含糖丨mtf丨提供免费药物咨询丨药理低能选手丨互fo😭😭😭丨愿每一个药物滥用者脱离深渊丨一切曾经的错误最后都要买单，最后谁都逃不掉 匿名提问https://t.co/72Eg4eXf8L",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/binbin779",
+                "end": 99,
+                "expanded_url": "https://ngl.link/binbin779",
+                "start": 76,
+                "url": "https://t.co/72Eg4eXf8L"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yaowubaike.ca",
+                "end": 23,
+                "expanded_url": "http://yaowubaike.ca",
+                "start": 0,
+                "url": "https://t.co/JSuLk93yzh"
+              }
+            ]
+          }
+        },
+        "id": "1775522951749591040",
+        "is_identity_verified": false,
+        "location": "普瑞巴林工厂🏭",
+        "most_recent_tweet_id": "2113174286605422958",
+        "name": "Rosemary🍥🏳️‍⚧️️‍",
+        "pinned_tweet_id": "2070154449046437916",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1775522951749591040/1789575342",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2009670845724274690/Dujk7KSM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 585,
+          "following_count": 411,
+          "like_count": 2985,
+          "listed_count": 2,
+          "media_count": 103,
+          "tweet_count": 858
+        },
+        "url": "https://t.co/JSuLk93yzh",
+        "username": "binbin77930833",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-11-04T08:41:30.000Z",
+        "description": "∣已梦游国家50+ | ｜男女混血 | 渝籍猪猪  | \n| 985没考 | 资深掌握汉语｜猪｜\n无门槛但是只欢迎有礼貌的好宝宝❤️要是真的很喜欢我想打赏就打赏一张小月卡就好了多的钱自己拿去买点好吃的❤️",
+        "id": "1720722874829570048",
+        "is_identity_verified": false,
+        "location": "重庆奶龙大学",
+        "most_recent_tweet_id": "2113135437481189751",
+        "name": "臨柒",
+        "pinned_tweet_id": "2104013752828084292",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720722874829570048/1775104531",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100036549215989760/AGtHS0fC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2058,
+          "following_count": 35,
+          "like_count": 266,
+          "listed_count": 9,
+          "media_count": 72,
+          "tweet_count": 203
+        },
+        "url": "",
+        "username": "07linseven",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
